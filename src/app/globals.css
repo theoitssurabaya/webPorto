@@ -321,6 +321,7 @@ h3 {
 }
 
 .container {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -2639,16 +2640,28 @@ h1, h2, h3, h4, .logo {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    min-height: 24px;
 }
 
 .cert-album-issuer {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    min-width: 0;
     font-family: var(--font-heading), sans-serif;
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--text-main);
+}
+
+.cert-album-issuer svg {
+    flex-shrink: 0;
+}
+
+.cert-album-issuer span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .cert-album-page {
@@ -2656,6 +2669,8 @@ h1, h2, h3, h4, .logo {
     font-size: 0.72rem;
     letter-spacing: 0.1em;
     color: #71717a;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .cert-album-stage {
@@ -2681,10 +2696,13 @@ h1, h2, h3, h4, .logo {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    min-height: 28px;
     text-align: left;
 }
 
 .cert-album-title {
+    flex: 1;
+    min-width: 0;
     font-family: var(--font-heading), sans-serif;
     font-size: 0.94rem;
     font-weight: 600;
@@ -2747,6 +2765,8 @@ h1, h2, h3, h4, .logo {
     font-family: var(--font-heading), sans-serif;
     font-size: 0.84rem;
     font-weight: 500;
+    white-space: nowrap;
+    flex-shrink: 0;
     cursor: pointer;
     transition: background-color 0.2s ease, border-color 0.2s ease;
 }
@@ -2782,6 +2802,12 @@ h1, h2, h3, h4, .logo {
     }
 
     .cert-album-controls {
+        gap: 10px;
+        justify-content: space-between;
+    }
+
+    .cert-album-controls .deck-dots {
+        min-width: 0;
         flex-wrap: wrap;
         justify-content: center;
     }

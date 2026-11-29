@@ -1,0 +1,346 @@
+- generic [active] [ref=e1]:
+  - region "Notifications alt+T"
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: THEO
+      - generic [ref=e5]:
+        - link "Profile" [ref=e6] [cursor=pointer]:
+          - /url: "#hero"
+        - link "Skills" [ref=e8] [cursor=pointer]:
+          - /url: "#skills"
+        - link "Education" [ref=e9] [cursor=pointer]:
+          - /url: "#education"
+        - link "Experience" [ref=e10] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Projects" [ref=e11] [cursor=pointer]:
+          - /url: "#projects"
+        - link "Contact" [ref=e12] [cursor=pointer]:
+          - /url: "#contact"
+        - button "Toggle Language" [ref=e14] [cursor=pointer]:
+          - generic [ref=e18]: EN
+  - main [ref=e19]:
+    - generic [ref=e22]:
+      - generic:
+        - img "Theo Pinem"
+      - generic [ref=e23]:
+        - heading "Theo Kawalisa Pinem" [level=1] [ref=e24]
+        - paragraph [ref=e25]: Computer Engineering student experienced in full-stack IoT, edge AI, and SCADA. Proven leader in deploying hardware-to-cloud pipelines and scalable networks.
+        - generic [ref=e26]:
+          - link "Explore Projects" [ref=e27] [cursor=pointer]:
+            - /url: "#projects"
+          - link "View CV" [ref=e28] [cursor=pointer]:
+            - /url: https://docs.google.com/document/d/1P2Ba_mgJQDykI40ddohtI2BP3aMW-UyPyubR9Fgw4RM/preview
+        - generic [ref=e29]:
+          - link "GitHub" [ref=e30] [cursor=pointer]:
+            - /url: https://github.com/theoitssurabaya
+          - link "LinkedIn" [ref=e33] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/theopinem/
+          - link "Email" [ref=e38] [cursor=pointer]:
+            - /url: "#contact"
+          - link "Instagram" [ref=e42] [cursor=pointer]:
+            - /url: https://www.instagram.com/pinemtheo/
+    - region "Experience & Affiliations" [ref=e46]:
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: Experience & Affiliations
+        - generic [ref=e49]:
+          - link "PLN Nusantara Power Services — Full-Stack Web Developer Intern" [ref=e50] [cursor=pointer]:
+            - /url: "#experience"
+            - img "PLN Nusantara Power Services" [ref=e52]
+          - link "Protergo Cyber Security — OT Engineer Intern" [ref=e53] [cursor=pointer]:
+            - /url: "#experience"
+            - img "Protergo Cyber Security" [ref=e55]
+          - link "B401 Robotics Lab (ITS) — Lab & Practicum Assistant" [ref=e56] [cursor=pointer]:
+            - /url: "#experience"
+            - img "B401 Robotics Lab (ITS)" [ref=e58]
+          - link "Coding Camp by DBS — AI Engineer Cohort" [ref=e59] [cursor=pointer]:
+            - /url: "#experience"
+            - img "Coding Camp by DBS" [ref=e61]
+    - generic [ref=e64]:
+      - heading "Skills & Certifications" [level=2] [ref=e66]
+      - generic [ref=e67]:
+        - button "Technical Skills" [ref=e68] [cursor=pointer]
+        - button "Certifications" [ref=e70] [cursor=pointer]
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e81]:
+              - heading "Industrial OT & SCADA" [level=3] [ref=e82]
+              - paragraph [ref=e83]: Industrial control systems, PLC sandboxes, real-time telemetry, and containerization.
+            - generic [ref=e84]: 06 TOOLS
+          - generic [ref=e85]:
+            - generic [ref=e86]: Omron PLC
+            - generic [ref=e87]: OpenPLC
+            - generic [ref=e88]: Modbus TCP
+            - generic [ref=e89]: Node-RED
+            - generic [ref=e90]: Apache IoTDB
+            - generic [ref=e91]: Docker
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e99]:
+              - heading "Embedded & Edge IoT" [level=3] [ref=e100]
+              - paragraph [ref=e101]: Microcontroller firmware, sensor/actuator interfacing, and hardware circuit design.
+            - generic [ref=e102]: 07 TOOLS
+          - generic [ref=e103]:
+            - generic [ref=e104]: ESP32
+            - generic [ref=e105]: ESP-IDF
+            - generic [ref=e106]: Raspberry Pi
+            - generic [ref=e107]: RTOS
+            - generic [ref=e108]: MQTT
+            - generic [ref=e109]: C / C++
+            - generic [ref=e110]: PCB & Wiring
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e119]:
+              - heading "Full-Stack & Cloud" [level=3] [ref=e120]
+              - paragraph [ref=e121]: Web portal engineering, REST APIs, cross-platform mobile apps, and cloud databases.
+            - generic [ref=e122]: 07 TOOLS
+          - generic [ref=e123]:
+            - generic [ref=e124]: React / Next.js
+            - generic [ref=e125]: Node.js
+            - generic [ref=e126]: FastAPI
+            - generic [ref=e127]: Flutter
+            - generic [ref=e128]: PostgreSQL
+            - generic [ref=e129]: Firebase
+            - generic [ref=e130]: Git & GitHub
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e147]:
+              - heading "AI & Machine Learning" [level=3] [ref=e148]
+              - paragraph [ref=e149]: Predictive modeling, computer vision, deep learning pipelines, and LLM integration.
+            - generic [ref=e150]: 06 TOOLS
+          - generic [ref=e151]:
+            - generic [ref=e152]: Deep Learning
+            - generic [ref=e153]: Computer Vision
+            - generic [ref=e154]: TensorFlow
+            - generic [ref=e155]: PyTorch
+            - generic [ref=e156]: Scikit-Learn
+            - generic [ref=e157]: LLM / Gemini API
+    - generic [ref=e160]:
+      - heading "Education Journey" [level=2] [ref=e162]
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - button "01 HIGHER EDUCATION" [ref=e166] [cursor=pointer]:
+            - generic [ref=e167]: "01"
+            - generic [ref=e168]: HIGHER EDUCATION
+          - button "02 SECONDARY EDUCATION" [ref=e169] [cursor=pointer]:
+            - generic [ref=e170]: "02"
+            - generic [ref=e171]: SECONDARY EDUCATION
+        - generic [ref=e172]:
+          - generic [ref=e173]: STAGE 1 OF 2
+          - generic [ref=e175]:
+            - button "Previous stage" [ref=e176] [cursor=pointer]
+            - button "Next stage" [ref=e179] [cursor=pointer]
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - generic [ref=e184]:
+              - generic [ref=e185]: HIGHER EDUCATION
+              - generic [ref=e190]: Aug 2023 – Aug 2027 (Expected)
+            - heading "Bachelor of Computer Engineering" [level=3] [ref=e191]
+            - heading "Institut Teknologi Sepuluh Nopember" [level=4] [ref=e192]
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - strong [ref=e195]: "Grade:"
+                - text: 3.57/4.00
+              - generic [ref=e196]:
+                - strong [ref=e197]: "TEFL:"
+                - text: "537"
+              - generic [ref=e198]:
+                - strong [ref=e199]: "Skills:"
+                - text: English as a Second Language (ESL)
+          - img "Institut Teknologi Sepuluh Nopember" [ref=e201]
+        - generic [ref=e202]:
+          - button "Bachelor of Computer Engineering" [ref=e203] [cursor=pointer]
+          - button "High School Diploma (Science)" [ref=e204] [cursor=pointer]
+    - generic [ref=e207]:
+      - heading "Experiences" [level=2] [ref=e209]
+      - generic [ref=e210]:
+        - button "All" [ref=e211] [cursor=pointer]
+        - button "Work Experience" [ref=e213] [cursor=pointer]
+        - button "Leadership & Organizational" [ref=e214] [cursor=pointer]
+      - generic [ref=e215]:
+        - generic [ref=e217]:
+          - button "Full-Stack Web Developer Intern PLN Nusantara Power Services" [ref=e218] [cursor=pointer]:
+            - generic [ref=e219]: Full-Stack Web Developer Intern
+            - generic [ref=e220]: PLN Nusantara Power Services
+          - button "Embedded Systems Practicum Assistant B401 Robotics & Intelligent Systems Lab" [ref=e221] [cursor=pointer]:
+            - generic [ref=e222]: Embedded Systems Practicum Assistant
+            - generic [ref=e223]: B401 Robotics & Intelligent Systems Lab
+          - button "Basic Programming Practicum Assistant B300 Multimedia & IoT Lab" [ref=e224] [cursor=pointer]:
+            - generic [ref=e225]: Basic Programming Practicum Assistant
+            - generic [ref=e226]: B300 Multimedia & IoT Lab
+          - button "Head of Development Bureau BEM FTEIC" [ref=e227] [cursor=pointer]:
+            - generic [ref=e228]: Head of Development Bureau
+            - generic [ref=e229]: BEM FTEIC
+          - button "Laboratory Assistant Robotics Lab (ITS)" [ref=e230] [cursor=pointer]:
+            - generic [ref=e231]: Laboratory Assistant
+            - generic [ref=e232]: Robotics Lab (ITS)
+          - button "OT Engineer Intern Protergo Cyber Security" [ref=e233] [cursor=pointer]:
+            - generic [ref=e234]: OT Engineer Intern
+            - generic [ref=e235]: Protergo Cyber Security
+          - button "Coordinator, Telematics Workshop Practicum Assistant B401 Robotics & Intelligent Systems Lab" [ref=e236] [cursor=pointer]:
+            - generic [ref=e237]: Coordinator, Telematics Workshop Practicum Assistant
+            - generic [ref=e238]: B401 Robotics & Intelligent Systems Lab
+          - button "AI Engineer Cohort DBS x Dicoding Coding Camp 2026" [ref=e239] [cursor=pointer]:
+            - generic [ref=e240]: AI Engineer Cohort
+            - generic [ref=e241]: DBS x Dicoding Coding Camp 2026
+          - button "Assistant Lecturer of Introduction to Robotics Institut Teknologi Sepuluh Nopember" [ref=e242] [cursor=pointer]:
+            - generic [ref=e243]: Assistant Lecturer of Introduction to Robotics
+            - generic [ref=e244]: Institut Teknologi Sepuluh Nopember
+          - button "Digital Circuit Practicum Assistant B401 Robotics & Intelligent Systems Lab" [ref=e245] [cursor=pointer]:
+            - generic [ref=e246]: Digital Circuit Practicum Assistant
+            - generic [ref=e247]: B401 Robotics & Intelligent Systems Lab
+          - button "Steering Committee PKMBK ITS" [ref=e248] [cursor=pointer]:
+            - generic [ref=e249]: Steering Committee
+            - generic [ref=e250]: PKMBK ITS
+          - button "Staff of Student Resource Development HIMATEKKOM ITS" [ref=e251] [cursor=pointer]:
+            - generic [ref=e252]: Staff of Student Resource Development
+            - generic [ref=e253]: HIMATEKKOM ITS
+          - button "Expert Staff of Mentor INCLENATION 2025" [ref=e254] [cursor=pointer]:
+            - generic [ref=e255]: Expert Staff of Mentor
+            - generic [ref=e256]: INCLENATION 2025
+          - button "Head of Security and License MAGE 11 (ITS)" [ref=e257] [cursor=pointer]:
+            - generic [ref=e258]: Head of Security and License
+            - generic [ref=e259]: MAGE 11 (ITS)
+          - button "Expert Staff of Security and License ITS Music Festival" [ref=e260] [cursor=pointer]:
+            - generic [ref=e261]: Expert Staff of Security and License
+            - generic [ref=e262]: ITS Music Festival
+          - button "Staff of Logistics Ini Lho ITS! Tangerang Raya" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: Staff of Logistics
+            - generic [ref=e265]: Ini Lho ITS! Tangerang Raya
+          - button "Staff of Logistics ITS EXPO 2024" [ref=e266] [cursor=pointer]:
+            - generic [ref=e267]: Staff of Logistics
+            - generic [ref=e268]: ITS EXPO 2024
+          - button "Staff of Logistics Moonzher University Week" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: Staff of Logistics
+            - generic [ref=e271]: Moonzher University Week
+        - generic [ref=e273]:
+          - generic [ref=e274]:
+            - heading "Full-Stack Web Developer Intern" [level=3] [ref=e275]
+            - generic [ref=e276]: Oct 2026 — Present
+          - heading "PLN Nusantara Power Services" [level=4] [ref=e277]
+          - list [ref=e278]:
+            - listitem [ref=e279]: ▹ Engineering a full-stack portal for certification monitoring and room reservations with RBAC.
+            - listitem [ref=e280]: ▹ Building a real-time booking matrix, automated expiration alerts, and a centralized dashboard.
+          - img "PLN Nusantara Power Services" [ref=e282]
+    - generic [ref=e285]:
+      - heading "Featured Projects" [level=2] [ref=e287]
+      - generic [ref=e288]:
+        - button "All" [ref=e289] [cursor=pointer]
+        - button "OT & SCADA" [ref=e291] [cursor=pointer]
+        - button "IoT & Embedded" [ref=e292] [cursor=pointer]
+        - button "AI & Software" [ref=e293] [cursor=pointer]
+      - generic [ref=e294]:
+        - generic [ref=e295]:
+          - generic [ref=e296]:
+            - generic [ref=e297]: IoT & Embedded
+            - img "Bird Shooter ESP32" [ref=e298]
+          - generic [ref=e299]:
+            - heading "Bird Shooter ESP32" [level=3] [ref=e300]
+            - paragraph [ref=e301]: Reaction-based arcade game on a 4x4 LED matrix challenging players to memorize and shoot targets at escalating speeds.
+            - generic [ref=e302]:
+              - generic [ref=e303]: C++
+              - generic [ref=e304]: Electrical Wiring
+              - generic [ref=e305]: ESP32
+            - button "Case Study" [ref=e307]
+        - generic [ref=e312] [cursor=pointer]:
+          - generic [ref=e313]:
+            - generic [ref=e314]: IoT & Embedded
+            - img "PZEM Anomaly Detector" [ref=e315]
+          - generic [ref=e316]:
+            - heading "PZEM Anomaly Detector" [level=3] [ref=e317]
+            - paragraph [ref=e318]: IoT system using PZEM-004T to monitor electrical parameters. Implemented machine learning to detect power consumption anomalies in real-time.
+            - generic [ref=e319]:
+              - generic [ref=e320]: RTOS
+              - generic [ref=e321]: Machine Learning
+              - generic [ref=e322]: Node-RED
+        - generic [ref=e323] [cursor=pointer]:
+          - generic [ref=e324]:
+            - generic [ref=e325]: IoT & Embedded
+            - img "Smart Irrigation" [ref=e326]
+          - generic [ref=e327]:
+            - heading "Smart Irrigation System" [level=3] [ref=e328]
+            - paragraph [ref=e329]: Automated plant watering system based on soil moisture levels. Includes a dashboard for historical data and manual override controls.
+            - generic [ref=e330]:
+              - generic [ref=e331]: ESP32
+              - generic [ref=e332]: ML
+              - generic [ref=e333]: Raspberry Pi
+        - generic [ref=e334] [cursor=pointer]:
+          - generic [ref=e335]:
+            - generic [ref=e336]: AI & Software
+            - img "Awas Ditabrak" [ref=e337]
+          - generic [ref=e338]:
+            - heading "Awas Ditabrak" [level=3] [ref=e339]
+            - paragraph [ref=e340]: A fast-paced 2D lane-avoidance game built with Python and Pygame. Features dynamic difficulty scaling, smooth animations, and a shield power-up system.
+            - generic [ref=e341]:
+              - generic [ref=e342]: Python
+              - generic [ref=e343]: Pygame
+              - generic [ref=e344]: Game
+        - generic [ref=e345] [cursor=pointer]:
+          - generic [ref=e346]:
+            - generic [ref=e347]: OT & SCADA
+            - img "Mini SCADA System" [ref=e348]
+          - generic [ref=e349]:
+            - heading "Mini SCADA System" [level=3] [ref=e350]
+            - paragraph [ref=e351]: A localized Supervisory Control and Data Acquisition system utilizing a PLC architecture for industrial monitoring and control.
+            - generic [ref=e352]:
+              - generic [ref=e353]: SCADA
+              - generic [ref=e354]: PLC
+              - generic [ref=e355]: Modbus
+      - generic [ref=e356]:
+        - button "Previous project" [ref=e357] [cursor=pointer]
+        - generic [ref=e360]:
+          - generic [ref=e361]: PROJECT 1 OF 10
+          - generic [ref=e362]:
+            - button "Go to Bird Shooter ESP32" [ref=e363] [cursor=pointer]
+            - button "Go to PZEM Anomaly Detector" [ref=e364] [cursor=pointer]
+            - button "Go to Smart Irrigation System" [ref=e365] [cursor=pointer]
+            - button "Go to Distance Target Game" [ref=e366] [cursor=pointer]
+            - button "Go to PERISAI" [ref=e367] [cursor=pointer]
+            - button "Go to Smart Dispenser IoT" [ref=e368] [cursor=pointer]
+            - button "Go to Fully Autonomous ESP32 Robotic Vehicle" [ref=e369] [cursor=pointer]
+            - button "Go to Wayfinder" [ref=e370] [cursor=pointer]
+            - button "Go to Awas Ditabrak" [ref=e371] [cursor=pointer]
+            - button "Go to Mini SCADA System" [ref=e372] [cursor=pointer]
+        - button "Next project" [ref=e373] [cursor=pointer]
+    - generic [ref=e378]:
+      - generic [ref=e379]:
+        - generic [ref=e380]:
+          - generic [ref=e381]:
+            - heading "Let's Build Something Together" [level=2] [ref=e382]
+            - paragraph [ref=e383]: My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+          - generic [ref=e384]:
+            - generic [ref=e390]:
+              - paragraph [ref=e391]: Email
+              - link "theopinem05@gmail.com" [ref=e392] [cursor=pointer]:
+                - /url: "#contact"
+            - generic [ref=e398]:
+              - paragraph [ref=e399]: Location
+              - paragraph [ref=e400]: Surabaya, Indonesia
+            - generic [ref=e405]:
+              - paragraph [ref=e406]: Phone
+              - link "+62 821 1415 0363" [ref=e407] [cursor=pointer]:
+                - /url: tel:+6282114150363
+        - generic [ref=e408]:
+          - generic [ref=e409]:
+            - heading "Send me a message" [level=3] [ref=e410]
+            - paragraph [ref=e411]: Open to full-time roles, internships, and technical collaboration.
+          - generic [ref=e412]:
+            - generic [ref=e413]:
+              - generic [ref=e414]: Your Name
+              - textbox "Your Name" [ref=e415]:
+                - /placeholder: John Doe
+            - generic [ref=e416]:
+              - generic [ref=e417]: Your Email
+              - textbox "Your Email" [ref=e418]:
+                - /placeholder: john@company.com
+          - generic [ref=e419]:
+            - generic [ref=e420]: Subject
+            - textbox "Subject" [ref=e421]:
+              - /placeholder: Project Inquiry / Career Opportunity
+          - generic [ref=e422]:
+            - generic [ref=e423]: Your Message
+            - textbox "Your Message" [ref=e424]:
+              - /placeholder: Write your message details...
+          - button "Send Message" [ref=e425] [cursor=pointer]
+      - paragraph [ref=e431]: © 2026 Theo Kawalisa Pinem
+  - button "Open Next.js Dev Tools" [ref=e437] [cursor=pointer]

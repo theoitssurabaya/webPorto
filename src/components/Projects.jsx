@@ -211,20 +211,21 @@ export default function Projects() {
                                         ))}
                                     </div>
 
-                                    <div className="deck-card-actions">
-                                        <button
-                                            type="button"
-                                            className="btn-primary deck-btn-primary"
-                                            onClick={(e) => {
-                                                e.stopPropagation();
-                                                if (isCenter) setSelectedProject(project);
-                                                else setActiveIndex(index);
-                                            }}
-                                        >
-                                            <span>{language === "id" ? "Detail Proyek" : "Case Study"}</span>
-                                            <ArrowUpRight size={15} />
-                                        </button>
-                                    </div>
+                                    {isCenter && (
+                                        <div className="deck-card-actions">
+                                            <button
+                                                type="button"
+                                                className="btn-primary deck-btn-primary"
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    setSelectedProject(project);
+                                                }}
+                                            >
+                                                <span>{language === "id" ? "Detail Proyek" : "Case Study"}</span>
+                                                <ArrowUpRight size={15} />
+                                            </button>
+                                        </div>
+                                    )}
                                 </div>
                             </motion.div>
                         );
