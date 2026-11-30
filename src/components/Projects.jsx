@@ -191,6 +191,7 @@ export default function Projects() {
                                         alt={project.alt}
                                         fill
                                         sizes="360px"
+                                        loading={isCenter ? "eager" : "lazy"}
                                         style={{
                                             objectFit: project.objFit || "cover",
                                             objectPosition: project.objPos || "center center",

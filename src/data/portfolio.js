@@ -347,8 +347,9 @@ export const projectList = [
     {
         key: "proj10",
         link: "https://github.com/theoitssurabaya/Mini-SCADA-System",
-        img: "assets/projects/miniSCADAsystem.jpeg",
+        img: "assets/projects/mini-scada-system.jpeg",
         alt: "Mini SCADA System",
+        objPos: "center 48%",
         tags: ["SCADA", "PLC", "Modbus"]
     }
 ];
