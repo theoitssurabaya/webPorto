@@ -2205,7 +2205,7 @@ h1, h2, h3, h4, .logo {
 .deck-stage {
     position: relative;
     width: 100%;
-    height: 520px;
+    height: 590px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2215,8 +2215,8 @@ h1, h2, h3, h4, .logo {
 
 .deck-card {
     position: absolute;
-    width: 340px;
-    height: 430px;
+    width: 420px;
+    height: 500px;
     border-radius: 14px;
     background: #111111;
     border: 1px solid #262626;
@@ -2243,7 +2243,7 @@ h1, h2, h3, h4, .logo {
 .deck-card-media {
     position: relative;
     width: 100%;
-    height: 185px;
+    height: 230px;
     background: #141414;
     border-bottom: 1px solid #262626;
     flex-shrink: 0;
@@ -2268,16 +2268,16 @@ h1, h2, h3, h4, .logo {
 }
 
 .deck-card-body {
-    padding: 18px;
+    padding: 22px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
     flex: 1;
     min-height: 0;
 }
 
 .deck-card-body h3 {
-    font-size: 1.08rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: var(--text-main);
     margin: 0;
@@ -2287,9 +2287,9 @@ h1, h2, h3, h4, .logo {
 }
 
 .deck-card-desc {
-    font-size: 0.88rem;
+    font-size: 0.94rem;
     color: var(--text-dim);
-    line-height: 1.5;
+    line-height: 1.55;
     margin: 0;
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -2300,19 +2300,19 @@ h1, h2, h3, h4, .logo {
 .deck-card-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 7px;
 }
 
 .deck-card-tag {
     display: inline-flex;
     align-items: center;
-    padding: 3px 8px;
+    padding: 4px 10px;
     border-radius: 6px;
     background: #18181b;
     border: 1px solid #27272a;
     color: #d4d4d8;
     font-family: var(--font-mono), monospace;
-    font-size: 0.72rem;
+    font-size: 0.76rem;
 }
 
 .deck-card-actions {
@@ -2414,12 +2414,16 @@ h1, h2, h3, h4, .logo {
 
 @media (max-width: 640px) {
     .deck-stage {
-        height: 440px;
+        height: 470px;
     }
 
     .deck-card {
-        width: 300px;
-        height: 415px;
+        width: 320px;
+        height: 440px;
+    }
+
+    .deck-card-media {
+        height: 195px;
     }
 }
 

@@ -155,8 +155,8 @@ export default function Projects() {
                         const isCenter = offset === 0;
                         const isContain = project.objFit === "contain";
 
-                        const xShift = offset * 235;
-                        const yShift = absOffset * 26;
+                        const xShift = offset * 280;
+                        const yShift = absOffset * 28;
                         const rotateDeg = offset * 8;
                         const scale = 1 - absOffset * 0.1;
                         const opacity = isCenter ? 1 : absOffset === 1 ? 0.72 : 0.36;
@@ -190,7 +190,7 @@ export default function Projects() {
                                         src={"/" + project.img}
                                         alt={project.alt}
                                         fill
-                                        sizes="360px"
+                                        sizes="(max-width: 640px) 320px, 420px"
                                         loading={isCenter ? "eager" : "lazy"}
                                         style={{
                                             objectFit: project.objFit || "cover",
